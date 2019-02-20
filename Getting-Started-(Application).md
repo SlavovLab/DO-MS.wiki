@@ -1,5 +1,3 @@
-# Getting Started - DO-MS Application
-
 DO-MS is an application to visualize mass-spec data both in an interactive application and static reports generated via. the command-line. In this document we'll walk you through analyzing an example dataset in the interactive application.
 
 **Table of Contents**
