@@ -1,5 +1,3 @@
-# AUTOMATION
-
 Automated report generation is available via. the ```do-ms_cmd.R``` script. To generate a report, simply run:
 
 ```
