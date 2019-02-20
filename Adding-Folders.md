@@ -1,5 +1,3 @@
-# Adding Folders
-
 Importing data in DO-MS is done by selecting one or more folders that correspond to the "txt" output from a MaxQuant search. The folder table starts out empty, and only when folders are added to the table can you select them for import and analysis.
 
 Begin adding a folder by clicking on the "Add Folder" button above the folder table.
