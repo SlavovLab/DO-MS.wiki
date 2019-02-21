@@ -2,9 +2,16 @@ DO-MS can be run from the command-line to generate reports. Insert DO-MS into yo
 
 **Table of Contents**
 
-1. [```do-ms_cmd.R```](#do-ms_cmdr)
-2. [Configuration File](#configuration-file)
-3. [Command-line Arguments](#command-line-arguments)
+1. [Example Data](#example-data)
+2. [```do-ms_cmd.R```](#do-ms_cmdr)
+3. [Configuration File](#configuration-file)
+4. [Command-line Arguments](#command-line-arguments)
+
+## Example Data
+
+We have provided an example data set online, SQC68, which was used for the Apex Offset figure in the DO-MS paper. You can download a .zip bundle of it here: [https://drive.google.com/open?id=1hcWDtnD9MzTZbF-qc0rGEFUBZgtlEQTv](https://drive.google.com/open?id=1hcWDtnD9MzTZbF-qc0rGEFUBZgtlEQTv). The contents of the archive are some of the outputs of the ```txt``` folder from a MaxQuant search.
+
+The only constraint for data in DO-MS is that it must be from MaxQuant version >= 1.6.0.16.
 
 
 ## ```do-ms_cmd.R```
