@@ -1,9 +1,22 @@
-This app was designed for and tested for MaxQuant >= 1.6.0.16. Much of the code is designed around the specific outputs from MaxQuant, such as the column names of the text output files, and the names of the files themselves (```evidence```, ```allPeptides```, etc). In addition, the modules for this app are designed to take advantage of the features of MaxQuant outputs, such as the full-width at half-maximum of elution peaks outputted when selecting the "Calculate peak properties" option. 
+This app was designed for and tested for MaxQuant >= 1.6.0.16. Much of the code is designed around the specific outputs from MaxQuant, such as the column names of the text output files, and the names of the files themselves (```evidence```, ```allPeptides```, etc). In addition, the modules for this app are designed to take advantage of the features of MaxQuant outputs, such as the full-width at half-maximum of elution peaks outputted when selecting the "Calculate peak properties" option.
 
+## Backwards Compatibility
+
+We are aware that older versions of MaxQuant have different column headers for some of the outputs. To solve this, we provide an editable list of column "aliases" (in ```settings.yaml```) where users can map their column names to the ones used in DO-MS. For example, DO-MS references the raw file column with ```Raw.file```. If your data has ```Rawfile``` instead, this can be mapped:
+
+```
+aliases:
+  'Raw.file':
+    - Rawfile
+```
+
+**If you come across any discrepancies, please let the authors know by opening a GitHub issue.** We want this software to be as smooth as possible, and would like to build in backwards-compatibility into the app.
+
+## Other search engines
 
 Adapting the core module technology of this application to the output of other search engines can conceptually be carried out in two ways:
 
-## Option 1: Convert output into MaxQuant-like files
+### Option 1: Convert output into MaxQuant-like files
 
 If you like the current modules and would like to keep their current display and features, the quickest strategy is to convert your search engine's output into tab-delimited text that shares the same structure (i.e., column names) as MaxQuant's output.
 
@@ -18,7 +31,7 @@ Our application mainly uses six tab-delimited files from MaxQuant (for non-DIA s
 
 If your search engine has the same general hierarchy of outputs, then the files and column names can be renamed to fit the general shape of the MaxQuant output. Otherwise, modules may need to be tweaked or removed for total compatibility.
 
-## Option 2: Rewrite Modules
+### Option 2: Rewrite Modules
 
 Very little of the static, server code is dependent on the MaxQuant names. The core dependencies are:
 
